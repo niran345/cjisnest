@@ -1,0 +1,881 @@
+{
+ "policy": "CJISSECPOL v6.1 (FBI CJIS Division, June 2026)",
+ "families": [
+  {
+   "code": "AG",
+   "name": "Agreements & Formal Audits",
+   "icon": "🤝"
+  },
+  {
+   "code": "AT",
+   "name": "Awareness & Training",
+   "icon": "🎓"
+  },
+  {
+   "code": "IR",
+   "name": "Incident Response",
+   "icon": "🚨"
+  },
+  {
+   "code": "AU",
+   "name": "Audit & Accountability",
+   "icon": "📜"
+  },
+  {
+   "code": "AC",
+   "name": "Access Control",
+   "icon": "🔐"
+  },
+  {
+   "code": "IA",
+   "name": "Identification & Authentication",
+   "icon": "🪪"
+  },
+  {
+   "code": "CM",
+   "name": "Configuration Management",
+   "icon": "⚙️"
+  },
+  {
+   "code": "MP",
+   "name": "Media Protection",
+   "icon": "💾"
+  },
+  {
+   "code": "PE",
+   "name": "Physical & Environmental",
+   "icon": "🏢"
+  },
+  {
+   "code": "SC",
+   "name": "System & Communications Protection",
+   "icon": "🛡️"
+  },
+  {
+   "code": "PS",
+   "name": "Personnel Security",
+   "icon": "🧑‍✈️"
+  },
+  {
+   "code": "MD",
+   "name": "Mobile Devices",
+   "icon": "📱"
+  },
+  {
+   "code": "SA",
+   "name": "System & Services Acquisition",
+   "icon": "🛒"
+  },
+  {
+   "code": "SI",
+   "name": "System & Information Integrity",
+   "icon": "🩺"
+  },
+  {
+   "code": "MA",
+   "name": "Maintenance",
+   "icon": "🔧"
+  },
+  {
+   "code": "PL",
+   "name": "Planning",
+   "icon": "🗺️"
+  },
+  {
+   "code": "CP",
+   "name": "Contingency Planning",
+   "icon": "🧯"
+  },
+  {
+   "code": "RA",
+   "name": "Risk Assessment",
+   "icon": "📈"
+  },
+  {
+   "code": "CA",
+   "name": "Assessment, Authorization & Monitoring",
+   "icon": "✅"
+  },
+  {
+   "code": "SR",
+   "name": "Supply Chain Risk Management",
+   "icon": "🔗"
+  }
+ ],
+ "controls": [
+  {
+   "id": "AG-1",
+   "fam": "AG",
+   "title": "Information exchange agreements",
+   "sum": "Written agreements are in place before CJI is shared with any other agency, contractor or vendor, and they spell out security responsibilities.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Signed user agreements / inter-agency MOUs"
+  },
+  {
+   "id": "AG-2",
+   "fam": "AG",
+   "title": "CJIS Security Addendum for contractors",
+   "sum": "Every private contractor with access to CJI has signed the CJIS Security Addendum, and certification pages are on file for each of their staff.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Signed addendum + certification pages"
+  },
+  {
+   "id": "AG-3",
+   "fam": "AG",
+   "title": "Management control agreements",
+   "sum": "Where a non-criminal-justice agency (e.g. city IT) supports CJI systems, a management control agreement keeps the criminal justice agency in control.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Signed MCA with city/county IT"
+  },
+  {
+   "id": "AG-4",
+   "fam": "AG",
+   "title": "Local Agency Security Officer (LASO)",
+   "sum": "A LASO is named, the CSA knows who it is, and they coordinate security for the agency.",
+   "pri": "high",
+   "every": 365,
+   "tip": "LASO appointment letter"
+  },
+  {
+   "id": "AG-5",
+   "fam": "AG",
+   "title": "Audit readiness & prior findings",
+   "sum": "Findings from the last CSA/FBI audit are tracked to closure, and the agency is ready for the next triennial audit.",
+   "pri": "high",
+   "every": 90,
+   "tip": "Corrective action plan with dates"
+  },
+  {
+   "id": "AT-1",
+   "fam": "AT",
+   "title": "Security awareness training policy",
+   "sum": "A documented policy and procedure covers who must be trained, on what, and how often.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Training policy document"
+  },
+  {
+   "id": "AT-2",
+   "fam": "AT",
+   "title": "Literacy training for all personnel",
+   "sum": "Everyone with unescorted access to CJI areas or systems completes security awareness training before access and at least annually.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Training roster with completion dates"
+  },
+  {
+   "id": "AT-3",
+   "fam": "AT",
+   "title": "Role-based training",
+   "sum": "Users, privileged users and security staff get extra training that fits their role.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Role-based course certificates"
+  },
+  {
+   "id": "AT-4",
+   "fam": "AT",
+   "title": "Training records",
+   "sum": "Training completion is recorded and the records are kept for audit.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Export from CJIS Online / LMS"
+  },
+  {
+   "id": "IR-1",
+   "fam": "IR",
+   "title": "Incident response policy & plan",
+   "sum": "A written plan explains how security incidents involving CJI are detected, reported, contained and recovered.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Incident response plan"
+  },
+  {
+   "id": "IR-2",
+   "fam": "IR",
+   "title": "Incident response training",
+   "sum": "Staff with incident duties are trained on the plan.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Training sign-in sheet"
+  },
+  {
+   "id": "IR-3",
+   "fam": "IR",
+   "title": "Incident response testing",
+   "sum": "The plan is exercised (tabletop or live) and lessons learned are recorded.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Tabletop exercise report"
+  },
+  {
+   "id": "IR-4",
+   "fam": "IR",
+   "title": "Incident handling & reporting to CSA",
+   "sum": "Incidents are tracked, and reported to the state CSA ISO (and onward to the FBI) within the required time.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Incident log + CSA report copies"
+  },
+  {
+   "id": "AU-1",
+   "fam": "AU",
+   "title": "Audit logging policy",
+   "sum": "A policy defines which events are logged on systems that process CJI.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Logging policy"
+  },
+  {
+   "id": "AU-2",
+   "fam": "AU",
+   "title": "Event logging",
+   "sum": "Logons, failed logons, privilege changes, access to CJI and other key events are captured.",
+   "pri": "high",
+   "every": 0,
+   "tip": "SIEM/syslog configuration screenshot"
+  },
+  {
+   "id": "AU-3",
+   "fam": "AU",
+   "title": "Content of audit records",
+   "sum": "Each log entry shows what happened, when, where, the source, outcome and the user.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Sample log entries"
+  },
+  {
+   "id": "AU-6",
+   "fam": "AU",
+   "title": "Audit record review",
+   "sum": "Logs are reviewed regularly for suspicious activity and findings are acted on.",
+   "pri": "high",
+   "every": 7,
+   "tip": "Weekly log review sign-off"
+  },
+  {
+   "id": "AU-9",
+   "fam": "AU",
+   "title": "Protection of audit information",
+   "sum": "Logs are protected from unauthorized change or deletion.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Log server access list"
+  },
+  {
+   "id": "AU-11",
+   "fam": "AU",
+   "title": "Audit record retention",
+   "sum": "Audit records are kept for at least the retention period set by the policy (commonly one year) or longer if required.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Retention settings"
+  },
+  {
+   "id": "AC-2",
+   "fam": "AC",
+   "title": "Account management",
+   "sum": "Accounts are approved, reviewed regularly, and disabled promptly when staff leave or no longer need access.",
+   "pri": "high",
+   "every": 90,
+   "tip": "Quarterly account review"
+  },
+  {
+   "id": "AC-3",
+   "fam": "AC",
+   "title": "Access enforcement",
+   "sum": "Systems only let users reach the CJI their job requires.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Role/permission matrix"
+  },
+  {
+   "id": "AC-6",
+   "fam": "AC",
+   "title": "Least privilege",
+   "sum": "Admin rights are limited to the people who need them, and admins use separate accounts for admin work.",
+   "pri": "high",
+   "every": 90,
+   "tip": "Privileged user list"
+  },
+  {
+   "id": "AC-7",
+   "fam": "AC",
+   "title": "Unsuccessful logon attempts",
+   "sum": "Accounts lock after repeated failed logons (verify the exact threshold and lockout time in the current policy).",
+   "pri": "med",
+   "every": 0,
+   "tip": "Lockout policy screenshot"
+  },
+  {
+   "id": "AC-8",
+   "fam": "AC",
+   "title": "System use notification",
+   "sum": "A warning banner is shown before logon to systems that access CJI.",
+   "pri": "low",
+   "every": 0,
+   "tip": "Logon banner screenshot"
+  },
+  {
+   "id": "AC-11",
+   "fam": "AC",
+   "title": "Device / session lock",
+   "sum": "Screens lock after a period of inactivity (verify the maximum allowed time in the current policy).",
+   "pri": "med",
+   "every": 0,
+   "tip": "GPO screenshot"
+  },
+  {
+   "id": "AC-17",
+   "fam": "AC",
+   "title": "Remote access",
+   "sum": "Remote access to CJI is authorized, encrypted, monitored and uses MFA.",
+   "pri": "high",
+   "every": 0,
+   "tip": "VPN configuration"
+  },
+  {
+   "id": "AC-18",
+   "fam": "AC",
+   "title": "Wireless access",
+   "sum": "Wireless networks that carry CJI are secured, encrypted and separated from public Wi-Fi.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Wi-Fi config"
+  },
+  {
+   "id": "AC-20",
+   "fam": "AC",
+   "title": "Use of external systems",
+   "sum": "Personally owned or third-party systems may only access CJI under documented rules.",
+   "pri": "med",
+   "every": 0,
+   "tip": "BYOD / external system policy"
+  },
+  {
+   "id": "IA-2",
+   "fam": "IA",
+   "title": "Multi-factor authentication",
+   "sum": "Users authenticate with MFA when accessing CJI, as required by the modernized policy.",
+   "pri": "high",
+   "every": 0,
+   "tip": "MFA enrollment report"
+  },
+  {
+   "id": "IA-4",
+   "fam": "IA",
+   "title": "Identifier management",
+   "sum": "Each user has a unique ID; shared or generic accounts are not used for CJI.",
+   "pri": "high",
+   "every": 0,
+   "tip": "User list showing unique IDs"
+  },
+  {
+   "id": "IA-5",
+   "fam": "IA",
+   "title": "Authenticator management",
+   "sum": "Passwords, tokens and certificates follow the CJIS authenticator rules (length, banned-password checks, resets).",
+   "pri": "high",
+   "every": 0,
+   "tip": "Password policy settings"
+  },
+  {
+   "id": "IA-8",
+   "fam": "IA",
+   "title": "Non-agency users",
+   "sum": "Contractors and other non-agency users are uniquely identified and authenticated too.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Vendor account list"
+  },
+  {
+   "id": "IA-12",
+   "fam": "IA",
+   "title": "Identity proofing",
+   "sum": "A person's identity is verified before their account is created.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Onboarding checklist"
+  },
+  {
+   "id": "CM-2",
+   "fam": "CM",
+   "title": "Baseline configuration",
+   "sum": "Approved secure baselines exist for workstations, servers and network devices.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Baseline documents / CIS benchmark"
+  },
+  {
+   "id": "CM-3",
+   "fam": "CM",
+   "title": "Change control",
+   "sum": "Changes to CJI systems are requested, approved, tested and documented.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Change tickets"
+  },
+  {
+   "id": "CM-7",
+   "fam": "CM",
+   "title": "Least functionality",
+   "sum": "Unneeded ports, services and software are disabled or removed.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Hardening checklist"
+  },
+  {
+   "id": "CM-8",
+   "fam": "CM",
+   "title": "System component inventory",
+   "sum": "An up-to-date inventory lists every device and system that handles CJI.",
+   "pri": "high",
+   "every": 180,
+   "tip": "Asset inventory"
+  },
+  {
+   "id": "CM-11",
+   "fam": "CM",
+   "title": "User-installed software",
+   "sum": "Users cannot install software on CJI systems without approval.",
+   "pri": "low",
+   "every": 0,
+   "tip": "Software restriction policy"
+  },
+  {
+   "id": "CM-NET",
+   "fam": "CM",
+   "title": "Network diagram",
+   "sum": "A current network diagram shows how CJI flows, with encryption points and boundaries marked.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Network topology diagram"
+  },
+  {
+   "id": "MP-2",
+   "fam": "MP",
+   "title": "Media access",
+   "sum": "Only authorized people can access digital and physical media that contain CJI.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Media access list"
+  },
+  {
+   "id": "MP-4",
+   "fam": "MP",
+   "title": "Media storage",
+   "sum": "Media with CJI is stored securely in a physically protected location.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Storage room photo / log"
+  },
+  {
+   "id": "MP-5",
+   "fam": "MP",
+   "title": "Media transport",
+   "sum": "Media taken outside secure areas is protected and tracked (encrypted digital media).",
+   "pri": "med",
+   "every": 0,
+   "tip": "Transport log"
+  },
+  {
+   "id": "MP-6",
+   "fam": "MP",
+   "title": "Media sanitization & disposal",
+   "sum": "Media is wiped or destroyed before reuse or disposal, witnessed by authorized staff, and logged.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Destruction certificates"
+  },
+  {
+   "id": "MP-7",
+   "fam": "MP",
+   "title": "Media use",
+   "sum": "Rules govern removable media such as USB drives on CJI systems.",
+   "pri": "low",
+   "every": 0,
+   "tip": "USB policy"
+  },
+  {
+   "id": "PE-2",
+   "fam": "PE",
+   "title": "Physically secure location",
+   "sum": "Areas where CJI is accessed are physically secure and the boundary is defined.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Floor plan with secure areas"
+  },
+  {
+   "id": "PE-3",
+   "fam": "PE",
+   "title": "Physical access control",
+   "sum": "Entry to secure areas is controlled with badges/keys and visitors are escorted.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Access control system report"
+  },
+  {
+   "id": "PE-5",
+   "fam": "PE",
+   "title": "Output device placement",
+   "sum": "Monitors and printers showing CJI are placed so unauthorized people cannot see them.",
+   "pri": "low",
+   "every": 0,
+   "tip": "Photo of terminal placement"
+  },
+  {
+   "id": "PE-8",
+   "fam": "PE",
+   "title": "Visitor access records",
+   "sum": "Visitor logs for secure areas are kept and reviewed.",
+   "pri": "med",
+   "every": 90,
+   "tip": "Visitor log"
+  },
+  {
+   "id": "SC-7",
+   "fam": "SC",
+   "title": "Boundary protection",
+   "sum": "Firewalls and network segmentation protect CJI systems from other networks.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Firewall rules export"
+  },
+  {
+   "id": "SC-8",
+   "fam": "SC",
+   "title": "Encryption in transit",
+   "sum": "CJI sent outside a physically secure location is encrypted with FIPS-validated cryptography.",
+   "pri": "high",
+   "every": 0,
+   "tip": "FIPS 140 certificate numbers"
+  },
+  {
+   "id": "SC-13",
+   "fam": "SC",
+   "title": "Cryptographic protection",
+   "sum": "Only approved, FIPS-validated cryptographic modules are used.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Crypto module list"
+  },
+  {
+   "id": "SC-28",
+   "fam": "SC",
+   "title": "Encryption at rest",
+   "sum": "CJI stored outside a physically secure location is encrypted.",
+   "pri": "high",
+   "every": 0,
+   "tip": "BitLocker / disk encryption report"
+  },
+  {
+   "id": "SC-CLOUD",
+   "fam": "SC",
+   "title": "Cloud services",
+   "sum": "Any cloud service that stores or processes CJI meets CJIS requirements and is under agency control (e.g. key management, US data location).",
+   "pri": "high",
+   "every": 365,
+   "tip": "Cloud provider CJIS documentation"
+  },
+  {
+   "id": "PS-3",
+   "fam": "PS",
+   "title": "Fingerprint background checks",
+   "sum": "Everyone with unescorted access to CJI has a state and national fingerprint-based record check before or soon after access is granted.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Fingerprint check dates per person"
+  },
+  {
+   "id": "PS-4",
+   "fam": "PS",
+   "title": "Personnel termination",
+   "sum": "Access is removed promptly when someone leaves, and badges/keys/devices are collected.",
+   "pri": "high",
+   "every": 0,
+   "tip": "Offboarding checklist"
+  },
+  {
+   "id": "PS-5",
+   "fam": "PS",
+   "title": "Personnel transfer",
+   "sum": "Access is reviewed and adjusted when someone changes role.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Transfer checklist"
+  },
+  {
+   "id": "PS-7",
+   "fam": "PS",
+   "title": "External personnel security",
+   "sum": "Contractor and vendor staff meet the same screening and training rules.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Vendor personnel roster"
+  },
+  {
+   "id": "MD-1",
+   "fam": "MD",
+   "title": "Mobile device management",
+   "sum": "Agency phones, tablets and laptops that access CJI are enrolled in MDM with remote wipe.",
+   "pri": "high",
+   "every": 90,
+   "tip": "MDM compliance report"
+  },
+  {
+   "id": "MD-2",
+   "fam": "MD",
+   "title": "Mobile device security",
+   "sum": "Mobile devices use screen locks, encryption, current OS updates and approved apps only.",
+   "pri": "high",
+   "every": 0,
+   "tip": "MDM policy settings"
+  },
+  {
+   "id": "MD-3",
+   "fam": "MD",
+   "title": "Lost or stolen devices",
+   "sum": "Lost or stolen devices are reported, locked or wiped quickly, and handled as incidents.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Lost device procedure"
+  },
+  {
+   "id": "SA-4",
+   "fam": "SA",
+   "title": "Acquisition requirements",
+   "sum": "Contracts for CJI systems include CJIS security requirements.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Contract security clauses"
+  },
+  {
+   "id": "SA-9",
+   "fam": "SA",
+   "title": "External system services",
+   "sum": "Outsourced IT and hosted services that touch CJI are documented and meet CJIS rules.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Service provider list"
+  },
+  {
+   "id": "SA-22",
+   "fam": "SA",
+   "title": "Unsupported system components",
+   "sum": "Software and hardware that no longer receive security updates are replaced or have approved compensating controls.",
+   "pri": "high",
+   "every": 180,
+   "tip": "End-of-life report"
+  },
+  {
+   "id": "SI-2",
+   "fam": "SI",
+   "title": "Flaw remediation (patching)",
+   "sum": "Security patches are tested and installed within defined timeframes.",
+   "pri": "high",
+   "every": 30,
+   "tip": "Patch compliance report"
+  },
+  {
+   "id": "SI-3",
+   "fam": "SI",
+   "title": "Malicious code protection",
+   "sum": "Anti-malware runs on all CJI systems and updates automatically.",
+   "pri": "high",
+   "every": 0,
+   "tip": "AV console report"
+  },
+  {
+   "id": "SI-4",
+   "fam": "SI",
+   "title": "System monitoring",
+   "sum": "Systems and networks are monitored for attacks and unusual activity.",
+   "pri": "high",
+   "every": 0,
+   "tip": "IDS/EDR alerts dashboard"
+  },
+  {
+   "id": "SI-5",
+   "fam": "SI",
+   "title": "Security alerts & advisories",
+   "sum": "The agency receives and acts on security advisories (e.g. CISA, vendor alerts).",
+   "pri": "med",
+   "every": 30,
+   "tip": "Advisory tracking"
+  },
+  {
+   "id": "SI-VS",
+   "fam": "SI",
+   "title": "Vulnerability scanning",
+   "sum": "Systems are scanned for vulnerabilities at least quarterly and after incidents, and findings are fixed.",
+   "pri": "high",
+   "every": 90,
+   "tip": "Scan reports with remediation"
+  },
+  {
+   "id": "SI-12",
+   "fam": "SI",
+   "title": "Information retention",
+   "sum": "CJI is retained and disposed of according to policy and law.",
+   "pri": "low",
+   "every": 0,
+   "tip": "Retention schedule"
+  },
+  {
+   "id": "MA-2",
+   "fam": "MA",
+   "title": "Controlled maintenance",
+   "sum": "Maintenance on CJI systems is scheduled, approved and logged.",
+   "pri": "low",
+   "every": 0,
+   "tip": "Maintenance log"
+  },
+  {
+   "id": "MA-4",
+   "fam": "MA",
+   "title": "Nonlocal (remote) maintenance",
+   "sum": "Remote vendor maintenance is approved, uses strong authentication and is monitored.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Remote session log"
+  },
+  {
+   "id": "MA-5",
+   "fam": "MA",
+   "title": "Maintenance personnel",
+   "sum": "Maintenance staff without clearance are escorted and supervised.",
+   "pri": "med",
+   "every": 0,
+   "tip": "Escort log"
+  },
+  {
+   "id": "PL-2",
+   "fam": "PL",
+   "title": "System security plan",
+   "sum": "A security plan describes each CJI system, its boundary and how controls are implemented.",
+   "pri": "high",
+   "every": 365,
+   "tip": "System security plan"
+  },
+  {
+   "id": "PL-4",
+   "fam": "PL",
+   "title": "Rules of behavior",
+   "sum": "Users sign rules of behavior before getting access to CJI.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Signed acknowledgements"
+  },
+  {
+   "id": "PL-POL",
+   "fam": "PL",
+   "title": "Local security policy",
+   "sum": "The agency's local security policy is current and at least as strict as CJISSECPOL.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Approved local policy"
+  },
+  {
+   "id": "CP-2",
+   "fam": "CP",
+   "title": "Contingency plan",
+   "sum": "A plan explains how to keep or restore CJI services during outages or disasters.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Contingency plan"
+  },
+  {
+   "id": "CP-4",
+   "fam": "CP",
+   "title": "Contingency plan testing",
+   "sum": "The contingency plan is tested and updated.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Test report"
+  },
+  {
+   "id": "CP-9",
+   "fam": "CP",
+   "title": "System backup",
+   "sum": "Backups are taken, encrypted, stored securely and restores are tested.",
+   "pri": "high",
+   "every": 90,
+   "tip": "Backup + restore test log"
+  },
+  {
+   "id": "RA-3",
+   "fam": "RA",
+   "title": "Risk assessment",
+   "sum": "Risks to CJI systems are assessed and documented, and updated when things change.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Risk assessment report"
+  },
+  {
+   "id": "RA-5",
+   "fam": "RA",
+   "title": "Vulnerability monitoring",
+   "sum": "Known vulnerabilities are tracked and prioritized for fixing.",
+   "pri": "high",
+   "every": 90,
+   "tip": "Vulnerability register"
+  },
+  {
+   "id": "CA-2",
+   "fam": "CA",
+   "title": "Control assessments",
+   "sum": "Security controls are assessed periodically to confirm they work.",
+   "pri": "high",
+   "every": 365,
+   "tip": "Self-assessment (this app's audit pack)"
+  },
+  {
+   "id": "CA-5",
+   "fam": "CA",
+   "title": "Plan of action & milestones",
+   "sum": "Gaps are tracked in a POA&M with owners and due dates.",
+   "pri": "high",
+   "every": 30,
+   "tip": "POA&M export"
+  },
+  {
+   "id": "CA-7",
+   "fam": "CA",
+   "title": "Continuous monitoring",
+   "sum": "A continuous monitoring strategy keeps an eye on control status between audits.",
+   "pri": "high",
+   "every": 90,
+   "tip": "Monitoring dashboard"
+  },
+  {
+   "id": "SR-2",
+   "fam": "SR",
+   "title": "Supply chain risk management plan",
+   "sum": "A plan covers risks from vendors, products and services used for CJI systems.",
+   "pri": "med",
+   "every": 365,
+   "tip": "SCRM plan"
+  },
+  {
+   "id": "SR-3",
+   "fam": "SR",
+   "title": "Supply chain controls",
+   "sum": "Vendors and products are vetted before purchase and monitored after.",
+   "pri": "med",
+   "every": 365,
+   "tip": "Vendor risk reviews"
+  },
+  {
+   "id": "SR-11",
+   "fam": "SR",
+   "title": "Component authenticity",
+   "sum": "Hardware and software come from trusted sources and are checked for tampering or counterfeits.",
+   "pri": "low",
+   "every": 0,
+   "tip": "Purchasing records"
+  }
+ ]
+}

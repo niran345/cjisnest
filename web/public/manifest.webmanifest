@@ -1,0 +1,25 @@
+{
+  "name": "CJISNest – CJIS Compliance Tracker",
+  "short_name": "CJISNest",
+  "description": "CJIS Security Policy compliance readiness tracker for US law enforcement agencies: controls, evidence, training, scans, incidents, vendors and audit pack.",
+  "id": "./",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1F3A",
+  "theme_color": "#0B1F3A",
+  "categories": ["business", "productivity", "government"],
+  "lang": "en-US",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Controls", "url": "./#controls", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Calendar", "url": "./#calendar", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Audit Pack", "url": "./#audit", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}

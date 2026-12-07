@@ -1,0 +1,12 @@
+{
+  "appId": "us.cjisnest.app",
+  "appName": "CJISNest",
+  "webDir": "www",
+  "backgroundColor": "#0B1F3A",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
